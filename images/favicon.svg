@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" height="64" viewBox="0 0 64 64" width="64">
+  <title>OLEA BITEZ</title>
+  <rect fill="#7C133B" height="64" rx="14" width="64"/>
+  <path d="M32 15C43.4 15 51 22.8 51 34C51 46.5 42 56 29.5 56     C18 56 10.5 48.2 10.5 37C10.5 24.4 19.6 15 32 15Z     M33.2 19C25.9 19 20 27.6 20 40C20 47.3 23 52 28.4 52     C35.7 52 41.5 43.2 41.5 31C41.5 23.7 38.5 19 33.2 19Z" fill="#FDFBF7" fill-rule="evenodd"/>
+  <path d="M38 12.5C41.3 6.7 48.8 5.5 56 8.1C52.9 14.5 44.2 16.1 38 12.5Z" fill="#D1DFA5"/>
+</svg>

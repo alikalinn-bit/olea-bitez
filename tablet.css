@@ -1,0 +1,32 @@
+/* Tablet menu layout */ 
+
+#menu > section {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+/* Tablet Hero Section */
+.hero {
+  min-height: 500px;
+  padding: 56px 32px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  max-width: 520px;
+  text-wrap: balance;
+}
+/* Tablet Garden Section */
+.garden-container {
+  grid-template-columns: 1fr;
+  gap:24px;
+  padding: 0 32px;
+}
+/* Tablet Contact Section */
+#contact {
+  gap:16px;
+}
+.contact-card {
+  padding:16px;
+}
+.contact-card a {
+  padding:8px 12px;
+}
